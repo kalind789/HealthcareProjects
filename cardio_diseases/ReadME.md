@@ -53,3 +53,7 @@ model = RandomForestClassifier(n_estimators=200, random_state=42)
 model.fit(X_train, y_train)
 
 print("Accuracy:", accuracy_score(y_test, model.predict(X_test)))
+```
+
+Able to achieve the following result:
+![Results](image.png)
